@@ -1,7 +1,7 @@
 {
  "metier": "Chargé·e CRM / marketing automation",
  "rome": "M1705",
- "genere_le": "2026-12-06 15:40 UTC",
+ "genere_le": "2026-12-07 19:34 UTC",
  "dates": [
   "2026-11-16",
   "2026-11-17",
@@ -22,7 +22,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "extractions": [
   {
@@ -1762,6 +1763,94 @@
    "total_annonce": "20",
    "recuperees": "20",
    "limites": "Offres d'alternance de La Bonne Alternance et de ses partenaires, code ROME M1705, dans un rayon de 100 km autour de 10 grandes villes (zones rurales moins couvertes) ; les « recruteurs » sont des entreprises que l'algorithme de La Bonne Alternance juge susceptibles d'embaucher (candidature spontanée), pas des offres publiées."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_automation",
+   "requete": "Mots-clés « marketing automation », France entière",
+   "parametres": "{\"motsCles\": \"marketing automation\"}",
+   "total_annonce": "3",
+   "recuperees": "3",
+   "limites": "Mots recherchés dans tout le texte de l'offre ; volume faible, donc sensible aux variations."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_crm",
+   "requete": "Mot-clé « CRM », France entière",
+   "parametres": "{\"motsCles\": \"CRM\"}",
+   "total_annonce": "256",
+   "recuperees": "256",
+   "limites": "Le mot « CRM » apparaît aussi dans des offres commerciales qui demandent seulement d'utiliser un logiciel CRM : le site distingue les offres dont l'intitulé désigne le métier."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_crm_m1705",
+   "requete": "Mot-clé « CRM » dans le code ROME M1705",
+   "parametres": "{\"codeROME\": \"M1705\", \"motsCles\": \"CRM\"}",
+   "total_annonce": "0",
+   "recuperees": "0",
+   "limites": "Croisement le plus proche du métier ; exclut les offres CRM classées dans un autre code ROME."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_fidelisation",
+   "requete": "Mots-clés « fidélisation client », France entière",
+   "parametres": "{\"motsCles\": \"fidélisation client\"}",
+   "total_annonce": "22",
+   "recuperees": "22",
+   "limites": "Ramène aussi des postes de vente ou de relation client en magasin : filtrés par l'intitulé."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_relationnel",
+   "requete": "Mots-clés « marketing relationnel », France entière",
+   "parametres": "{\"motsCles\": \"marketing relationnel\"}",
+   "total_annonce": "2",
+   "recuperees": "2",
+   "limites": "Mots recherchés dans tout le texte ; capte les offres CRM qui n'utilisent pas le sigle."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_rome_m1705",
+   "requete": "Code ROME M1705 (Marketing), France entière",
+   "parametres": "{\"codeROME\": \"M1705\"}",
+   "total_annonce": "197",
+   "recuperees": "0",
+   "limites": "Toutes les offres classées M1705 par France Travail, au-delà du seul CRM ; le classement ROME est fait par le recruteur ou le conseiller."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "La Bonne Alternance (API offres)",
+   "requete_id": "lba_m1705",
+   "requete": "Offres en alternance, code ROME M1705, 10 grandes villes",
+   "parametres": "{\"romes\": \"M1705\", \"rayon_km\": 100, \"villes\": \"Paris, Lyon, Clermont-Ferrand, Bordeaux, Lille, Nantes, Marseille, Toulouse, Strasbourg, Rennes\"}",
+   "total_annonce": "12",
+   "recuperees": "12",
+   "limites": "Offres d'alternance de La Bonne Alternance et de ses partenaires, code ROME M1705, dans un rayon de 100 km autour de 10 grandes villes (zones rurales moins couvertes) ; les « recruteurs » sont des entreprises que l'algorithme de La Bonne Alternance juge susceptibles d'embaucher (candidature spontanée), pas des offres publiées."
+  },
+  {
+   "date": "2026-12-07",
+   "heure_utc": "19:33",
+   "canal": "La Bonne Alternance (API recruteurs)",
+   "requete_id": "lba_recruteurs",
+   "requete": "Entreprises susceptibles de recruter, M1705, autour de Clermont-Ferrand",
+   "parametres": "{\"romes\": \"M1705\", \"autour_de\": \"Clermont-Ferrand\", \"rayon_km\": 60}",
+   "total_annonce": "20",
+   "recuperees": "20",
+   "limites": "Offres d'alternance de La Bonne Alternance et de ses partenaires, code ROME M1705, dans un rayon de 100 km autour de 10 grandes villes (zones rurales moins couvertes) ; les « recruteurs » sont des entreprises que l'algorithme de La Bonne Alternance juge susceptibles d'embaucher (candidature spontanée), pas des offres publiées."
   }
  ],
  "sources": {
@@ -1895,6 +1984,10 @@
    {
     "date": "2026-12-06",
     "total": 3
+   },
+   {
+    "date": "2026-12-07",
+    "total": 3
    }
   ],
   "ft_crm": [
@@ -1977,6 +2070,10 @@
    {
     "date": "2026-12-06",
     "total": 265
+   },
+   {
+    "date": "2026-12-07",
+    "total": 256
    }
   ],
   "ft_crm_m1705": [
@@ -2058,6 +2155,10 @@
    },
    {
     "date": "2026-12-06",
+    "total": 0
+   },
+   {
+    "date": "2026-12-07",
     "total": 0
    }
   ],
@@ -2141,6 +2242,10 @@
    {
     "date": "2026-12-06",
     "total": 23
+   },
+   {
+    "date": "2026-12-07",
+    "total": 22
    }
   ],
   "ft_relationnel": [
@@ -2222,6 +2327,10 @@
    },
    {
     "date": "2026-12-06",
+    "total": 2
+   },
+   {
+    "date": "2026-12-07",
     "total": 2
    }
   ],
@@ -2305,6 +2414,10 @@
    {
     "date": "2026-12-06",
     "total": 205
+   },
+   {
+    "date": "2026-12-07",
+    "total": 197
    }
   ],
   "lba_m1705": [
@@ -2382,6 +2495,10 @@
    },
    {
     "date": "2026-12-06",
+    "total": 12
+   },
+   {
+    "date": "2026-12-07",
     "total": 12
    }
   ],
@@ -2461,21 +2578,25 @@
    {
     "date": "2026-12-06",
     "total": 20
+   },
+   {
+    "date": "2026-12-07",
+    "total": 20
    }
   ]
  },
- "derniere": "2026-12-06",
+ "derniere": "2026-12-07",
  "comptes": {
-  "offres_uniques": 299,
-  "offres_metier": 49,
-  "offres_metier_ft": 49,
+  "offres_uniques": 289,
+  "offres_metier": 48,
+  "offres_metier_ft": 48,
   "offres_metier_lba": 0,
-  "alternance": 7
+  "alternance": 6
  },
  "variantes": [
   {
    "label": "Chargé·e CRM",
-   "n": 23
+   "n": 22
   },
   {
    "label": "CRM manager / responsable CRM",
@@ -2559,7 +2680,7 @@
  "regions": [
   {
    "label": "Île-de-France",
-   "n": 27
+   "n": 26
   },
   {
    "label": "Auvergne-Rhône-Alpes",
@@ -2601,7 +2722,7 @@
  "departements": [
   {
    "label": "75",
-   "n": 17
+   "n": 16
   },
   {
    "label": "92",
@@ -2655,7 +2776,7 @@
   },
   {
    "label": "CDD - 12 Mois",
-   "n": 7
+   "n": 6
   },
   {
    "label": "CDD - 6 Mois",
@@ -2677,7 +2798,7 @@
  "experience": [
   {
    "label": "Expérience exigée",
-   "n": 29
+   "n": 28
   },
   {
    "label": "Débutant accepté",
@@ -2687,7 +2808,7 @@
  "tailles": [
   {
    "label": "Non renseignée",
-   "n": 28
+   "n": 27
   },
   {
    "label": "50 à 99 salariés",
@@ -2731,9 +2852,9 @@
   }
  ],
  "salaires": {
-  "n_ft": 49,
+  "n_ft": 48,
   "n_affiche": 26,
-  "part_affiche": 53.1,
+  "part_affiche": 54.2,
   "n_montants": 25,
   "mediane_min_mensuel": 3333,
   "min": 1897,
@@ -2771,7 +2892,7 @@
    "label": "Analyse de données / KPI",
    "categorie": "Compétence",
    "n": 36,
-   "part": 73.5,
+   "part": 75.0,
    "formation": "Partiel (expérience)",
    "justification": "Simulation Forage : définition de KPI."
   },
@@ -2779,7 +2900,7 @@
    "label": "Marketing automation / scénarios",
    "categorie": "Compétence",
    "n": 22,
-   "part": 44.9,
+   "part": 45.8,
    "formation": "À compléter",
    "justification": "Vérifier dans la maquette du Master 2 (UE marketing digital)."
   },
@@ -2787,7 +2908,7 @@
    "label": "Gestion de projet",
    "categorie": "Compétence",
    "n": 22,
-   "part": 44.9,
+   "part": 45.8,
    "formation": "À compléter",
    "justification": ""
   },
@@ -2795,55 +2916,55 @@
    "label": "Excel",
    "categorie": "Outil",
    "n": 22,
-   "part": 44.9,
+   "part": 45.8,
    "formation": "Oui (CV)",
    "justification": ""
   },
   {
    "label": "Segmentation / ciblage",
    "categorie": "Compétence",
-   "n": 19,
-   "part": 38.8,
+   "n": 18,
+   "part": 37.5,
    "formation": "Oui (expérience)",
    "justification": "Simulation Forage : segmentation des cibles. À croiser avec la maquette du Master."
   },
   {
    "label": "Emailing / campagnes e-mail",
    "categorie": "Compétence",
-   "n": 16,
-   "part": 32.7,
+   "n": 15,
+   "part": 31.2,
    "formation": "Oui (expérience)",
    "justification": "Simulation Forage : emailings et lettre d'information."
   },
   {
    "label": "Fidélisation / rétention",
    "categorie": "Compétence",
-   "n": 16,
-   "part": 32.7,
+   "n": 15,
+   "part": 31.2,
+   "formation": "À compléter",
+   "justification": "Vérifier dans la maquette du Master 2."
+  },
+  {
+   "label": "Parcours client",
+   "categorie": "Compétence",
+   "n": 14,
+   "part": 29.2,
    "formation": "À compléter",
    "justification": "Vérifier dans la maquette du Master 2."
   },
   {
    "label": "Rédaction / contenus",
    "categorie": "Compétence",
-   "n": 15,
-   "part": 30.6,
+   "n": 14,
+   "part": 29.2,
    "formation": "Oui (expérience)",
    "justification": "Office National des Pêches : contenus Instagram et LinkedIn."
-  },
-  {
-   "label": "Parcours client",
-   "categorie": "Compétence",
-   "n": 14,
-   "part": 28.6,
-   "formation": "À compléter",
-   "justification": "Vérifier dans la maquette du Master 2."
   },
   {
    "label": "RGPD / qualité de la base",
    "categorie": "Compétence",
    "n": 12,
-   "part": 24.5,
+   "part": 25.0,
    "formation": "À compléter",
    "justification": ""
   },
@@ -2851,7 +2972,7 @@
    "label": "Lead scoring / génération de leads",
    "categorie": "Compétence",
    "n": 9,
-   "part": 18.4,
+   "part": 18.8,
    "formation": "À compléter",
    "justification": ""
   },
@@ -2859,7 +2980,7 @@
    "label": "Intelligence artificielle",
    "categorie": "Compétence",
    "n": 9,
-   "part": 18.4,
+   "part": 18.8,
    "formation": "Partiel (autoformation)",
    "justification": "Usage de Claude IA (CV)."
   },
@@ -2867,7 +2988,7 @@
    "label": "Salesforce",
    "categorie": "Outil",
    "n": 9,
-   "part": 18.4,
+   "part": 18.8,
    "formation": "Non",
    "justification": "Aucun cours ni expérience à ce jour."
   },
@@ -2875,7 +2996,7 @@
    "label": "Anglais",
    "categorie": "Compétence",
    "n": 8,
-   "part": 16.3,
+   "part": 16.7,
    "formation": "À compléter",
    "justification": ""
   },
@@ -2883,7 +3004,7 @@
    "label": "Brevo (Sendinblue)",
    "categorie": "Outil",
    "n": 6,
-   "part": 12.2,
+   "part": 12.5,
    "formation": "Non",
    "justification": ""
   },
@@ -2891,7 +3012,7 @@
    "label": "Adobe Campaign",
    "categorie": "Outil",
    "n": 6,
-   "part": 12.2,
+   "part": 12.5,
    "formation": "Non",
    "justification": ""
   },
@@ -2899,7 +3020,7 @@
    "label": "SQL",
    "categorie": "Outil",
    "n": 6,
-   "part": 12.2,
+   "part": 12.5,
    "formation": "Non",
    "justification": ""
   },
@@ -2907,7 +3028,7 @@
    "label": "Mailchimp / Klaviyo",
    "categorie": "Outil",
    "n": 5,
-   "part": 10.2,
+   "part": 10.4,
    "formation": "Non",
    "justification": ""
   },
@@ -2915,7 +3036,7 @@
    "label": "HubSpot",
    "categorie": "Outil",
    "n": 4,
-   "part": 8.2,
+   "part": 8.3,
    "formation": "Oui (certification)",
    "justification": "Certification Inbound Marketing HubSpot Academy."
   },
@@ -2923,7 +3044,7 @@
    "label": "Google Analytics",
    "categorie": "Outil",
    "n": 4,
-   "part": 8.2,
+   "part": 8.3,
    "formation": "À compléter",
    "justification": ""
   },
@@ -2931,7 +3052,7 @@
    "label": "A/B testing",
    "categorie": "Compétence",
    "n": 3,
-   "part": 6.1,
+   "part": 6.2,
    "formation": "À compléter",
    "justification": ""
   },
@@ -2939,7 +3060,7 @@
    "label": "Microsoft Dynamics",
    "categorie": "Outil",
    "n": 3,
-   "part": 6.1,
+   "part": 6.2,
    "formation": "Non",
    "justification": ""
   },
@@ -2947,7 +3068,7 @@
    "label": "Selligent / Actito / Splio",
    "categorie": "Outil",
    "n": 3,
-   "part": 6.1,
+   "part": 6.2,
    "formation": "Non",
    "justification": ""
   },
@@ -2955,7 +3076,7 @@
    "label": "Power BI / Looker / Tableau",
    "categorie": "Outil",
    "n": 1,
-   "part": 2.0,
+   "part": 2.1,
    "formation": "Non",
    "justification": ""
   },
@@ -2963,7 +3084,7 @@
    "label": "Canva / suite Adobe",
    "categorie": "Outil",
    "n": 1,
-   "part": 2.0,
+   "part": 2.1,
    "formation": "Oui (CV)",
    "justification": "Photoshop, Illustrator, InDesign, Canva."
   }
@@ -3020,159 +3141,159 @@
  ],
  "evolution": {
   "de": "2026-11-16",
-  "a": "2026-12-06",
+  "a": "2026-12-07",
   "n_avant": 39,
-  "n_apres": 49,
+  "n_apres": 48,
   "mots": [
-   {
-    "label": "Emailing / campagnes e-mail",
-    "avant": 20.5,
-    "apres": 32.7,
-    "delta": 12.2
-   },
    {
     "label": "Adobe Campaign",
     "avant": 0.0,
-    "apres": 12.2,
-    "delta": 12.2
+    "apres": 12.5,
+    "delta": 12.5
+   },
+   {
+    "label": "Emailing / campagnes e-mail",
+    "avant": 20.5,
+    "apres": 31.2,
+    "delta": 10.7
    },
    {
     "label": "Google Analytics",
     "avant": 0.0,
-    "apres": 8.2,
-    "delta": 8.2
-   },
-   {
-    "label": "Segmentation / ciblage",
-    "avant": 30.8,
-    "apres": 38.8,
-    "delta": 8.0
+    "apres": 8.3,
+    "delta": 8.3
    },
    {
     "label": "Brevo (Sendinblue)",
     "avant": 5.1,
-    "apres": 12.2,
-    "delta": 7.1
+    "apres": 12.5,
+    "delta": 7.4
    },
    {
     "label": "Marketing automation / scénarios",
     "avant": 38.5,
-    "apres": 44.9,
-    "delta": 6.4
+    "apres": 45.8,
+    "delta": 7.3
+   },
+   {
+    "label": "Segmentation / ciblage",
+    "avant": 30.8,
+    "apres": 37.5,
+    "delta": 6.7
    },
    {
     "label": "Intelligence artificielle",
     "avant": 12.8,
-    "apres": 18.4,
-    "delta": 5.6
-   },
-   {
-    "label": "Mailchimp / Klaviyo",
-    "avant": 5.1,
-    "apres": 10.2,
-    "delta": 5.1
-   },
-   {
-    "label": "Rédaction / contenus",
-    "avant": 25.6,
-    "apres": 30.6,
-    "delta": 5.0
+    "apres": 18.8,
+    "delta": 6.0
    },
    {
     "label": "Analyse de données / KPI",
     "avant": 69.2,
-    "apres": 73.5,
-    "delta": 4.3
+    "apres": 75.0,
+    "delta": 5.8
+   },
+   {
+    "label": "Mailchimp / Klaviyo",
+    "avant": 5.1,
+    "apres": 10.4,
+    "delta": 5.3
    },
    {
     "label": "Excel",
     "avant": 41.0,
-    "apres": 44.9,
-    "delta": 3.9
-   },
-   {
-    "label": "A/B testing",
-    "avant": 2.6,
-    "apres": 6.1,
-    "delta": 3.5
-   },
-   {
-    "label": "Selligent / Actito / Splio",
-    "avant": 2.6,
-    "apres": 6.1,
-    "delta": 3.5
+    "apres": 45.8,
+    "delta": 4.8
    },
    {
     "label": "Parcours client",
     "avant": 25.6,
-    "apres": 28.6,
-    "delta": 3.0
+    "apres": 29.2,
+    "delta": 3.6
    },
    {
-    "label": "Canva / suite Adobe",
-    "avant": 0.0,
-    "apres": 2.0,
-    "delta": 2.0
+    "label": "A/B testing",
+    "avant": 2.6,
+    "apres": 6.2,
+    "delta": 3.6
+   },
+   {
+    "label": "Rédaction / contenus",
+    "avant": 25.6,
+    "apres": 29.2,
+    "delta": 3.6
+   },
+   {
+    "label": "Selligent / Actito / Splio",
+    "avant": 2.6,
+    "apres": 6.2,
+    "delta": 3.6
    },
    {
     "label": "SQL",
     "avant": 10.3,
-    "apres": 12.2,
-    "delta": 1.9
+    "apres": 12.5,
+    "delta": 2.2
+   },
+   {
+    "label": "Canva / suite Adobe",
+    "avant": 0.0,
+    "apres": 2.1,
+    "delta": 2.1
    },
    {
     "label": "RGPD / qualité de la base",
     "avant": 23.1,
-    "apres": 24.5,
-    "delta": 1.4
+    "apres": 25.0,
+    "delta": 1.9
    },
    {
     "label": "Salesforce",
     "avant": 17.9,
-    "apres": 18.4,
-    "delta": 0.5
+    "apres": 18.8,
+    "delta": 0.9
    },
    {
     "label": "HubSpot",
     "avant": 7.7,
-    "apres": 8.2,
-    "delta": 0.5
+    "apres": 8.3,
+    "delta": 0.6
    },
    {
     "label": "Gestion de projet",
     "avant": 46.2,
-    "apres": 44.9,
-    "delta": -1.3
+    "apres": 45.8,
+    "delta": -0.4
    },
    {
     "label": "Anglais",
     "avant": 17.9,
-    "apres": 16.3,
-    "delta": -1.6
+    "apres": 16.7,
+    "delta": -1.2
    },
    {
     "label": "Power BI / Looker / Tableau",
     "avant": 5.1,
-    "apres": 2.0,
-    "delta": -3.1
+    "apres": 2.1,
+    "delta": -3.0
    },
    {
     "label": "Microsoft Dynamics",
     "avant": 12.8,
-    "apres": 6.1,
-    "delta": -6.7
+    "apres": 6.2,
+    "delta": -6.6
    },
    {
     "label": "Lead scoring / génération de leads",
     "avant": 25.6,
-    "apres": 18.4,
-    "delta": -7.2
+    "apres": 18.8,
+    "delta": -6.8
    },
    {
     "label": "Fidélisation / rétention",
     "avant": 48.7,
-    "apres": 32.7,
-    "delta": -16.0
+    "apres": 31.2,
+    "delta": -17.5
    }
   ]
  },
@@ -3186,11 +3307,11 @@
    "n": 3
   },
   {
-   "label": "ISCOD",
-   "n": 3
+   "label": "Fed Group",
+   "n": 2
   },
   {
-   "label": "Fed Group",
+   "label": "ISCOD",
    "n": 2
   },
   {
@@ -3439,14 +3560,8 @@
   ]
  },
  "publication": {
-  "reference": "2026-12-06",
+  "reference": "2026-12-07",
   "semaines": [
-   {
-    "debut": "2026-10-12",
-    "fin": "2026-10-18",
-    "n_metier": 1,
-    "n_collectees": 11
-   },
    {
     "debut": "2026-10-19",
     "fin": "2026-10-25",
@@ -3457,59 +3572,65 @@
     "debut": "2026-10-26",
     "fin": "2026-11-01",
     "n_metier": 0,
-    "n_collectees": 13
+    "n_collectees": 12
    },
    {
     "debut": "2026-11-02",
     "fin": "2026-11-08",
     "n_metier": 7,
-    "n_collectees": 20
+    "n_collectees": 18
    },
    {
     "debut": "2026-11-09",
     "fin": "2026-11-15",
     "n_metier": 3,
-    "n_collectees": 28
+    "n_collectees": 25
    },
    {
     "debut": "2026-11-16",
     "fin": "2026-11-22",
     "n_metier": 6,
-    "n_collectees": 37
+    "n_collectees": 36
    },
    {
     "debut": "2026-11-23",
     "fin": "2026-11-29",
-    "n_metier": 14,
-    "n_collectees": 63
+    "n_metier": 13,
+    "n_collectees": 59
    },
    {
     "debut": "2026-11-30",
     "fin": "2026-12-06",
     "n_metier": 17,
-    "n_collectees": 104
+    "n_collectees": 101
+   },
+   {
+    "debut": "2026-12-07",
+    "fin": "2026-12-07",
+    "n_metier": 0,
+    "n_collectees": 4
    }
   ],
   "variantes": {
    "Chargé·e CRM": [
     0,
     0,
-    0,
     1,
     1,
     4,
-    9,
-    7
+    8,
+    7,
+    0
    ],
    "CRM manager / responsable CRM": [
-    0,
     0,
     0,
     3,
     1,
     1,
     2,
-    7
+    7,
+    0
    ],
    "Emailing / marketing client": [
     0,
@@ -3517,32 +3638,32 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0
    ],
    "Marketing relationnel / fidélisation": [
-    1,
     0,
     0,
     2,
     1,
     1,
     1,
-    2
+    2,
+    0
    ],
    "Marketing automation": [
     0,
     0,
-    0,
     1,
     0,
     0,
     0,
-    1
+    1,
+    0
    ]
   },
-  "avant": 1,
+  "avant": 2,
   "sans_date": 0
  },
  "veille": [
@@ -3835,16 +3956,6 @@
    "alternance": "non",
    "canal": "France Travail",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216TFXT"
-  },
-  {
-   "date_publication": "2026-11-23",
-   "intitule": "Alternance Assistant(e) E-commerce, CRM & Marketing Digital / Alternance - Paris (H/F)",
-   "entreprise": "ISCOD",
-   "commune": "75 - Paris 11e Arrondissement",
-   "contrat": "CDD - 12 Mois",
-   "alternance": "oui",
-   "canal": "France Travail",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9101221"
   },
   {
    "date_publication": "2026-11-23",
