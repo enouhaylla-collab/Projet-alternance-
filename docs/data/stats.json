@@ -1,7 +1,7 @@
 {
  "metier": "Chargé·e CRM / marketing automation",
  "rome": "M1705",
- "genere_le": "2026-12-17 13:06 UTC",
+ "genere_le": "2026-12-18 12:46 UTC",
  "dates": [
   "2026-11-16",
   "2026-11-17",
@@ -32,7 +32,8 @@
   "2026-12-13",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "extractions": [
   {
@@ -2630,6 +2631,94 @@
    "total_annonce": "213",
    "recuperees": "0",
    "limites": "Toutes les offres classées M1705 par France Travail, au-delà du seul CRM ; le classement ROME est fait par le recruteur ou le conseiller."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_automation",
+   "requete": "Mots-clés « marketing automation », France entière",
+   "parametres": "{\"motsCles\": \"marketing automation\"}",
+   "total_annonce": "5",
+   "recuperees": "5",
+   "limites": "Mots recherchés dans tout le texte de l'offre ; volume faible, donc sensible aux variations."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_crm",
+   "requete": "Mot-clé « CRM », France entière",
+   "parametres": "{\"motsCles\": \"CRM\"}",
+   "total_annonce": "274",
+   "recuperees": "274",
+   "limites": "Le mot « CRM » apparaît aussi dans des offres commerciales qui demandent seulement d'utiliser un logiciel CRM : le site distingue les offres dont l'intitulé désigne le métier."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_crm_m1705",
+   "requete": "Mot-clé « CRM » dans le code ROME M1705",
+   "parametres": "{\"codeROME\": \"M1705\", \"motsCles\": \"CRM\"}",
+   "total_annonce": "1",
+   "recuperees": "1",
+   "limites": "Croisement le plus proche du métier ; exclut les offres CRM classées dans un autre code ROME."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_fidelisation",
+   "requete": "Mots-clés « fidélisation client », France entière",
+   "parametres": "{\"motsCles\": \"fidélisation client\"}",
+   "total_annonce": "25",
+   "recuperees": "25",
+   "limites": "Ramène aussi des postes de vente ou de relation client en magasin : filtrés par l'intitulé."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_relationnel",
+   "requete": "Mots-clés « marketing relationnel », France entière",
+   "parametres": "{\"motsCles\": \"marketing relationnel\"}",
+   "total_annonce": "3",
+   "recuperees": "3",
+   "limites": "Mots recherchés dans tout le texte ; capte les offres CRM qui n'utilisent pas le sigle."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "France Travail (API Offres d'emploi v2)",
+   "requete_id": "ft_rome_m1705",
+   "requete": "Code ROME M1705 (Marketing), France entière",
+   "parametres": "{\"codeROME\": \"M1705\"}",
+   "total_annonce": "224",
+   "recuperees": "0",
+   "limites": "Toutes les offres classées M1705 par France Travail, au-delà du seul CRM ; le classement ROME est fait par le recruteur ou le conseiller."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "La Bonne Alternance (API offres)",
+   "requete_id": "lba_m1705",
+   "requete": "Offres en alternance, code ROME M1705, 10 grandes villes",
+   "parametres": "{\"romes\": \"M1705\", \"rayon_km\": 100, \"villes\": \"Paris, Lyon, Clermont-Ferrand, Bordeaux, Lille, Nantes, Marseille, Toulouse, Strasbourg, Rennes\"}",
+   "total_annonce": "5",
+   "recuperees": "5",
+   "limites": "Offres d'alternance de La Bonne Alternance et de ses partenaires, code ROME M1705, dans un rayon de 100 km autour de 10 grandes villes (zones rurales moins couvertes) ; les « recruteurs » sont des entreprises que l'algorithme de La Bonne Alternance juge susceptibles d'embaucher (candidature spontanée), pas des offres publiées."
+  },
+  {
+   "date": "2026-12-18",
+   "heure_utc": "12:46",
+   "canal": "La Bonne Alternance (API recruteurs)",
+   "requete_id": "lba_recruteurs",
+   "requete": "Entreprises susceptibles de recruter, M1705, autour de Clermont-Ferrand",
+   "parametres": "{\"romes\": \"M1705\", \"autour_de\": \"Clermont-Ferrand\", \"rayon_km\": 60}",
+   "total_annonce": "20",
+   "recuperees": "20",
+   "limites": "Offres d'alternance de La Bonne Alternance et de ses partenaires, code ROME M1705, dans un rayon de 100 km autour de 10 grandes villes (zones rurales moins couvertes) ; les « recruteurs » sont des entreprises que l'algorithme de La Bonne Alternance juge susceptibles d'embaucher (candidature spontanée), pas des offres publiées."
   }
  ],
  "sources": {
@@ -2803,6 +2892,10 @@
    {
     "date": "2026-12-17",
     "total": 5
+   },
+   {
+    "date": "2026-12-18",
+    "total": 5
    }
   ],
   "ft_crm": [
@@ -2925,6 +3018,10 @@
    {
     "date": "2026-12-17",
     "total": 285
+   },
+   {
+    "date": "2026-12-18",
+    "total": 274
    }
   ],
   "ft_crm_m1705": [
@@ -3047,6 +3144,10 @@
    {
     "date": "2026-12-17",
     "total": 0
+   },
+   {
+    "date": "2026-12-18",
+    "total": 1
    }
   ],
   "ft_fidelisation": [
@@ -3168,6 +3269,10 @@
    },
    {
     "date": "2026-12-17",
+    "total": 25
+   },
+   {
+    "date": "2026-12-18",
     "total": 25
    }
   ],
@@ -3291,6 +3396,10 @@
    {
     "date": "2026-12-17",
     "total": 2
+   },
+   {
+    "date": "2026-12-18",
+    "total": 3
    }
   ],
   "ft_rome_m1705": [
@@ -3413,6 +3522,10 @@
    {
     "date": "2026-12-17",
     "total": 213
+   },
+   {
+    "date": "2026-12-18",
+    "total": 224
    }
   ],
   "lba_m1705": [
@@ -3527,6 +3640,10 @@
    {
     "date": "2026-12-16",
     "total": 11
+   },
+   {
+    "date": "2026-12-18",
+    "total": 5
    }
   ],
   "lba_recruteurs": [
@@ -3641,40 +3758,48 @@
    {
     "date": "2026-12-16",
     "total": 20
+   },
+   {
+    "date": "2026-12-18",
+    "total": 20
    }
   ]
  },
- "derniere": "2026-12-17",
+ "derniere": "2026-12-18",
  "comptes": {
-  "offres_uniques": 310,
-  "offres_metier": 53,
-  "offres_metier_ft": 53,
+  "offres_uniques": 305,
+  "offres_metier": 56,
+  "offres_metier_ft": 56,
   "offres_metier_lba": 0,
   "alternance": 8
  },
  "variantes": [
   {
    "label": "Chargé·e CRM",
-   "n": 29
+   "n": 27
   },
   {
    "label": "CRM manager / responsable CRM",
-   "n": 11
+   "n": 14
   },
   {
    "label": "Marketing relationnel / fidélisation",
-   "n": 7
+   "n": 8
+  },
+  {
+   "label": "Emailing / marketing client",
+   "n": 4
   },
   {
    "label": "Marketing automation",
    "n": 3
-  },
-  {
-   "label": "Emailing / marketing client",
-   "n": 3
   }
  ],
  "intitules": [
+  {
+   "label": "Chargé de base de données clients / CRM",
+   "n": 2
+  },
   {
    "label": "CRM Manager - Avanci",
    "n": 2
@@ -3682,10 +3807,6 @@
   {
    "label": "Alternance Assistant Assistant chef de projet Marketing Client & CRM - Paris",
    "n": 2
-  },
-  {
-   "label": "Chargé de base de données clients / CRM",
-   "n": 1
   },
   {
    "label": "Consultant Revenue Operations / RevOps & CRM",
@@ -3700,7 +3821,27 @@
    "n": 1
   },
   {
-   "label": "Campaign Manager CRM",
+   "label": "CRM Manager Luxe / Retail",
+   "n": 1
+  },
+  {
+   "label": "Alternance Assistant chef de projet Marketing Client et CRM",
+   "n": 1
+  },
+  {
+   "label": "Chef de projet CRM et digitalisation",
+   "n": 1
+  },
+  {
+   "label": "SIEGE - Digital & CRM Manager",
+   "n": 1
+  },
+  {
+   "label": "Responsable Marketing CRM",
+   "n": 1
+  },
+  {
+   "label": "CRM Manager / CDI / Full Remote",
    "n": 1
   },
   {
@@ -3713,26 +3854,6 @@
   },
   {
    "label": "Senior Data Scientist - CRM & Client Intelligence - CDI",
-   "n": 1
-  },
-  {
-   "label": "Alternance 1 an - Assistant CRM & Marketing Automation",
-   "n": 1
-  },
-  {
-   "label": "Head of CRM Center of Excellence",
-   "n": 1
-  },
-  {
-   "label": "Consultant CRM",
-   "n": 1
-  },
-  {
-   "label": "Chargé de projets CRM - TRICOTS SAINT JAMES",
-   "n": 1
-  },
-  {
-   "label": "Consultant ERP/CRM Sage",
    "n": 1
   }
  ],
@@ -3758,6 +3879,10 @@
    "n": 3
   },
   {
+   "label": "Provence-Alpes-Côte d'Azur",
+   "n": 3
+  },
+  {
    "label": "Non renseignée",
    "n": 2
   },
@@ -3766,8 +3891,12 @@
    "n": 2
   },
   {
-   "label": "Provence-Alpes-Côte d'Azur",
-   "n": 2
+   "label": "Occitanie",
+   "n": 1
+  },
+  {
+   "label": "Nouvelle-Aquitaine",
+   "n": 1
   },
   {
    "label": "Centre-Val de Loire",
@@ -3777,11 +3906,11 @@
  "departements": [
   {
    "label": "75",
-   "n": 15
+   "n": 16
   },
   {
    "label": "92",
-   "n": 7
+   "n": 8
   },
   {
    "label": "35",
@@ -3796,7 +3925,7 @@
    "n": 3
   },
   {
-   "label": "78",
+   "label": "?",
    "n": 2
   },
   {
@@ -3804,11 +3933,11 @@
    "n": 2
   },
   {
-   "label": "?",
+   "label": "91",
    "n": 2
   },
   {
-   "label": "91",
+   "label": "13",
    "n": 2
   },
   {
@@ -3820,14 +3949,14 @@
    "n": 1
   },
   {
-   "label": "50",
+   "label": "34",
    "n": 1
   }
  ],
  "contrats": [
   {
    "label": "CDI",
-   "n": 38
+   "n": 41
   },
   {
    "label": "CDD - 12 Mois",
@@ -3839,11 +3968,7 @@
   },
   {
    "label": "CDD - 2 Mois",
-   "n": 1
-  },
-  {
-   "label": "Intérim - 36 Mois",
-   "n": 1
+   "n": 2
   },
   {
    "label": "Intérim - 3 Mois",
@@ -3857,11 +3982,11 @@
  "experience": [
   {
    "label": "Débutant accepté",
-   "n": 28
+   "n": 29
   },
   {
    "label": "Expérience exigée",
-   "n": 25
+   "n": 27
   }
  ],
  "tailles": [
@@ -3874,12 +3999,20 @@
    "n": 5
   },
   {
+   "label": "3 à 5 salariés",
+   "n": 4
+  },
+  {
    "label": "50 à 99 salariés",
    "n": 4
   },
   {
-   "label": "3 à 5 salariés",
+   "label": "0 salarié (n'ayant pas d'effectif au 31/12 mais ayant employé des salariés au cours de l'année de référence)",
    "n": 3
+  },
+  {
+   "label": "10 à 19 salariés",
+   "n": 2
   },
   {
    "label": "20 à 49 salariés",
@@ -3890,19 +4023,11 @@
    "n": 2
   },
   {
-   "label": "0 salarié (n'ayant pas d'effectif au 31/12 mais ayant employé des salariés au cours de l'année de référence)",
-   "n": 2
-  },
-  {
    "label": "1 ou 2 salariés",
    "n": 1
   },
   {
    "label": "250 à 499 salariés",
-   "n": 1
-  },
-  {
-   "label": "10 à 19 salariés",
    "n": 1
   },
   {
@@ -3915,32 +4040,32 @@
   }
  ],
  "salaires": {
-  "n_ft": 53,
-  "n_affiche": 26,
-  "part_affiche": 49.1,
-  "n_montants": 24,
-  "mediane_min_mensuel": 3542,
+  "n_ft": 56,
+  "n_affiche": 29,
+  "part_affiche": 51.8,
+  "n_montants": 27,
+  "mediane_min_mensuel": 3333,
   "min": 1897,
   "max": 5833,
   "exemples": [
    {
     "label": "Annuel de 50000.0 Euros à 60000.0 Euros",
-    "n": 3
+    "n": 4
+   },
+   {
+    "label": "Mensuel de 2000.0 Euros",
+    "n": 2
+   },
+   {
+    "label": "Rémunération selon profil et expérience",
+    "n": 2
    },
    {
     "label": "Annuel de 35000.0 Euros à 45000.0 Euros",
     "n": 2
    },
    {
-    "label": "Selon expériences",
-    "n": 1
-   },
-   {
     "label": "Annuel de 32000.0 Euros à 35000.0 Euros",
-    "n": 1
-   },
-   {
-    "label": "Rémunération selon profil et expérience",
     "n": 1
    },
    {
@@ -3949,125 +4074,150 @@
    }
   ]
  },
- "facettes": {},
+ "facettes": {
+  "typeContrat": [
+   {
+    "label": "CDI",
+    "n": 1
+   }
+  ],
+  "experience": [
+   {
+    "label": "2",
+    "n": 1
+   }
+  ],
+  "qualification": [
+   {
+    "label": "X",
+    "n": 1
+   }
+  ],
+  "natureContrat": [
+   {
+    "label": "E1",
+    "n": 1
+   }
+  ]
+ },
  "competences": [
   {
    "label": "Analyse de données / KPI",
    "categorie": "Compétence",
-   "n": 42,
-   "part": 79.2,
+   "n": 46,
+   "part": 82.1,
    "formation": "Partiel (expérience)",
    "justification": "Simulation Forage : définition de KPI."
   },
   {
    "label": "Marketing automation / scénarios",
    "categorie": "Compétence",
-   "n": 27,
-   "part": 50.9,
+   "n": 29,
+   "part": 51.8,
    "formation": "À compléter",
    "justification": "Vérifier dans la maquette du Master 2 (UE marketing digital)."
   },
   {
    "label": "Gestion de projet",
    "categorie": "Compétence",
-   "n": 25,
-   "part": 47.2,
+   "n": 28,
+   "part": 50.0,
    "formation": "À compléter",
+   "justification": ""
+  },
+  {
+   "label": "Excel",
+   "categorie": "Outil",
+   "n": 24,
+   "part": 42.9,
+   "formation": "Oui (CV)",
    "justification": ""
   },
   {
    "label": "Segmentation / ciblage",
    "categorie": "Compétence",
    "n": 21,
-   "part": 39.6,
+   "part": 37.5,
    "formation": "Oui (expérience)",
    "justification": "Simulation Forage : segmentation des cibles. À croiser avec la maquette du Master."
-  },
-  {
-   "label": "Excel",
-   "categorie": "Outil",
-   "n": 21,
-   "part": 39.6,
-   "formation": "Oui (CV)",
-   "justification": ""
   },
   {
    "label": "Emailing / campagnes e-mail",
    "categorie": "Compétence",
    "n": 20,
-   "part": 37.7,
+   "part": 35.7,
    "formation": "Oui (expérience)",
    "justification": "Simulation Forage : emailings et lettre d'information."
   },
   {
-   "label": "Fidélisation / rétention",
+   "label": "RGPD / qualité de la base",
    "categorie": "Compétence",
-   "n": 18,
-   "part": 34.0,
+   "n": 20,
+   "part": 35.7,
    "formation": "À compléter",
-   "justification": "Vérifier dans la maquette du Master 2."
+   "justification": ""
   },
   {
-   "label": "Rédaction / contenus",
+   "label": "Fidélisation / rétention",
    "categorie": "Compétence",
-   "n": 17,
-   "part": 32.1,
-   "formation": "Oui (expérience)",
-   "justification": "Office National des Pêches : contenus Instagram et LinkedIn."
+   "n": 19,
+   "part": 33.9,
+   "formation": "À compléter",
+   "justification": "Vérifier dans la maquette du Master 2."
   },
   {
    "label": "Parcours client",
    "categorie": "Compétence",
-   "n": 16,
-   "part": 30.2,
+   "n": 18,
+   "part": 32.1,
    "formation": "À compléter",
    "justification": "Vérifier dans la maquette du Master 2."
   },
   {
-   "label": "RGPD / qualité de la base",
+   "label": "Lead scoring / génération de leads",
    "categorie": "Compétence",
    "n": 16,
-   "part": 30.2,
+   "part": 28.6,
    "formation": "À compléter",
    "justification": ""
   },
   {
-   "label": "Lead scoring / génération de leads",
+   "label": "Rédaction / contenus",
    "categorie": "Compétence",
-   "n": 15,
-   "part": 28.3,
-   "formation": "À compléter",
-   "justification": ""
+   "n": 16,
+   "part": 28.6,
+   "formation": "Oui (expérience)",
+   "justification": "Office National des Pêches : contenus Instagram et LinkedIn."
   },
   {
    "label": "Salesforce",
    "categorie": "Outil",
-   "n": 12,
-   "part": 22.6,
+   "n": 14,
+   "part": 25.0,
    "formation": "Non",
    "justification": "Aucun cours ni expérience à ce jour."
   },
   {
    "label": "Intelligence artificielle",
    "categorie": "Compétence",
-   "n": 11,
-   "part": 20.8,
+   "n": 12,
+   "part": 21.4,
    "formation": "Partiel (autoformation)",
    "justification": "Usage de Claude IA (CV)."
   },
   {
    "label": "Anglais",
    "categorie": "Compétence",
-   "n": 8,
-   "part": 15.1,
+   "n": 11,
+   "part": 19.6,
    "formation": "À compléter",
    "justification": ""
   },
   {
    "label": "Brevo (Sendinblue)",
    "categorie": "Outil",
-   "n": 8,
-   "part": 15.1,
+   "n": 9,
+   "part": 16.1,
    "formation": "Non",
    "justification": ""
   },
@@ -4075,23 +4225,15 @@
    "label": "SQL",
    "categorie": "Outil",
    "n": 8,
-   "part": 15.1,
+   "part": 14.3,
    "formation": "Non",
    "justification": ""
   },
   {
-   "label": "A/B testing",
-   "categorie": "Compétence",
-   "n": 7,
-   "part": 13.2,
-   "formation": "À compléter",
-   "justification": ""
-  },
-  {
-   "label": "Adobe Campaign",
+   "label": "Mailchimp / Klaviyo",
    "categorie": "Outil",
-   "n": 6,
-   "part": 11.3,
+   "n": 7,
+   "part": 12.5,
    "formation": "Non",
    "justification": ""
   },
@@ -4099,39 +4241,47 @@
    "label": "HubSpot",
    "categorie": "Outil",
    "n": 5,
-   "part": 9.4,
+   "part": 8.9,
    "formation": "Oui (certification)",
    "justification": "Certification Inbound Marketing HubSpot Academy."
   },
   {
-   "label": "Mailchimp / Klaviyo",
+   "label": "Adobe Campaign",
    "categorie": "Outil",
    "n": 5,
-   "part": 9.4,
+   "part": 8.9,
    "formation": "Non",
+   "justification": ""
+  },
+  {
+   "label": "A/B testing",
+   "categorie": "Compétence",
+   "n": 4,
+   "part": 7.1,
+   "formation": "À compléter",
    "justification": ""
   },
   {
    "label": "Selligent / Actito / Splio",
    "categorie": "Outil",
-   "n": 3,
-   "part": 5.7,
+   "n": 4,
+   "part": 7.1,
    "formation": "Non",
    "justification": ""
   },
   {
    "label": "Google Analytics",
    "categorie": "Outil",
-   "n": 3,
-   "part": 5.7,
+   "n": 4,
+   "part": 7.1,
    "formation": "À compléter",
    "justification": ""
   },
   {
    "label": "Microsoft Dynamics",
    "categorie": "Outil",
-   "n": 2,
-   "part": 3.8,
+   "n": 3,
+   "part": 5.4,
    "formation": "Non",
    "justification": ""
   },
@@ -4155,19 +4305,23 @@
  "competences_ft": [
   {
    "label": "Analyse de données expérimentales",
-   "n": 3
+   "n": 4
   },
   {
    "label": "Techniques de communication orales, écrites et numériques",
-   "n": 3
+   "n": 4
   },
   {
    "label": "Recueillir l'avis et les remarques d'un client",
-   "n": 3
+   "n": 4
   },
   {
    "label": "Traiter les demandes de support technique",
-   "n": 3
+   "n": 4
+  },
+  {
+   "label": "Mettre en place des solutions d'amélioration de la performance",
+   "n": 2
   },
   {
    "label": "Marketing (mercatique)",
@@ -4175,10 +4329,6 @@
   },
   {
    "label": "Elaborer une stratégie commerciale",
-   "n": 1
-  },
-  {
-   "label": "Mettre en place des solutions d'amélioration de la performance",
    "n": 1
   },
   {
@@ -4204,141 +4354,141 @@
  ],
  "evolution": {
   "de": "2026-11-16",
-  "a": "2026-12-17",
+  "a": "2026-12-18",
   "n_avant": 39,
-  "n_apres": 53,
+  "n_apres": 56,
   "mots": [
    {
     "label": "Emailing / campagnes e-mail",
     "avant": 20.5,
-    "apres": 37.7,
-    "delta": 17.2
+    "apres": 35.7,
+    "delta": 15.2
    },
    {
     "label": "Marketing automation / scénarios",
     "avant": 38.5,
-    "apres": 50.9,
-    "delta": 12.4
-   },
-   {
-    "label": "Adobe Campaign",
-    "avant": 0.0,
-    "apres": 11.3,
-    "delta": 11.3
-   },
-   {
-    "label": "A/B testing",
-    "avant": 2.6,
-    "apres": 13.2,
-    "delta": 10.6
+    "apres": 51.8,
+    "delta": 13.3
    },
    {
     "label": "Analyse de données / KPI",
     "avant": 69.2,
-    "apres": 79.2,
-    "delta": 10.0
-   },
-   {
-    "label": "Brevo (Sendinblue)",
-    "avant": 5.1,
-    "apres": 15.1,
-    "delta": 10.0
-   },
-   {
-    "label": "Segmentation / ciblage",
-    "avant": 30.8,
-    "apres": 39.6,
-    "delta": 8.8
-   },
-   {
-    "label": "Intelligence artificielle",
-    "avant": 12.8,
-    "apres": 20.8,
-    "delta": 8.0
+    "apres": 82.1,
+    "delta": 12.9
    },
    {
     "label": "RGPD / qualité de la base",
     "avant": 23.1,
-    "apres": 30.2,
+    "apres": 35.7,
+    "delta": 12.6
+   },
+   {
+    "label": "Brevo (Sendinblue)",
+    "avant": 5.1,
+    "apres": 16.1,
+    "delta": 11.0
+   },
+   {
+    "label": "Adobe Campaign",
+    "avant": 0.0,
+    "apres": 8.9,
+    "delta": 8.9
+   },
+   {
+    "label": "Intelligence artificielle",
+    "avant": 12.8,
+    "apres": 21.4,
+    "delta": 8.6
+   },
+   {
+    "label": "Mailchimp / Klaviyo",
+    "avant": 5.1,
+    "apres": 12.5,
+    "delta": 7.4
+   },
+   {
+    "label": "Salesforce",
+    "avant": 17.9,
+    "apres": 25.0,
     "delta": 7.1
    },
    {
-    "label": "Rédaction / contenus",
+    "label": "Google Analytics",
+    "avant": 0.0,
+    "apres": 7.1,
+    "delta": 7.1
+   },
+   {
+    "label": "Segmentation / ciblage",
+    "avant": 30.8,
+    "apres": 37.5,
+    "delta": 6.7
+   },
+   {
+    "label": "Parcours client",
     "avant": 25.6,
     "apres": 32.1,
     "delta": 6.5
    },
    {
-    "label": "Google Analytics",
-    "avant": 0.0,
-    "apres": 5.7,
-    "delta": 5.7
-   },
-   {
-    "label": "SQL",
-    "avant": 10.3,
-    "apres": 15.1,
-    "delta": 4.8
-   },
-   {
-    "label": "Salesforce",
-    "avant": 17.9,
-    "apres": 22.6,
-    "delta": 4.7
-   },
-   {
-    "label": "Parcours client",
-    "avant": 25.6,
-    "apres": 30.2,
-    "delta": 4.6
-   },
-   {
-    "label": "Mailchimp / Klaviyo",
-    "avant": 5.1,
-    "apres": 9.4,
-    "delta": 4.3
+    "label": "A/B testing",
+    "avant": 2.6,
+    "apres": 7.1,
+    "delta": 4.5
    },
    {
     "label": "Selligent / Actito / Splio",
     "avant": 2.6,
-    "apres": 5.7,
-    "delta": 3.1
+    "apres": 7.1,
+    "delta": 4.5
    },
    {
-    "label": "Lead scoring / génération de leads",
-    "avant": 25.6,
-    "apres": 28.3,
-    "delta": 2.7
-   },
-   {
-    "label": "HubSpot",
-    "avant": 7.7,
-    "apres": 9.4,
-    "delta": 1.7
+    "label": "SQL",
+    "avant": 10.3,
+    "apres": 14.3,
+    "delta": 4.0
    },
    {
     "label": "Gestion de projet",
     "avant": 46.2,
-    "apres": 47.2,
-    "delta": 1.0
+    "apres": 50.0,
+    "delta": 3.8
+   },
+   {
+    "label": "Lead scoring / génération de leads",
+    "avant": 25.6,
+    "apres": 28.6,
+    "delta": 3.0
+   },
+   {
+    "label": "Rédaction / contenus",
+    "avant": 25.6,
+    "apres": 28.6,
+    "delta": 3.0
+   },
+   {
+    "label": "Excel",
+    "avant": 41.0,
+    "apres": 42.9,
+    "delta": 1.9
+   },
+   {
+    "label": "Anglais",
+    "avant": 17.9,
+    "apres": 19.6,
+    "delta": 1.7
+   },
+   {
+    "label": "HubSpot",
+    "avant": 7.7,
+    "apres": 8.9,
+    "delta": 1.2
    },
    {
     "label": "Canva / suite Adobe",
     "avant": 0.0,
     "apres": 0.0,
     "delta": 0.0
-   },
-   {
-    "label": "Excel",
-    "avant": 41.0,
-    "apres": 39.6,
-    "delta": -1.4
-   },
-   {
-    "label": "Anglais",
-    "avant": 17.9,
-    "apres": 15.1,
-    "delta": -2.8
    },
    {
     "label": "Power BI / Looker / Tableau",
@@ -4349,14 +4499,14 @@
    {
     "label": "Microsoft Dynamics",
     "avant": 12.8,
-    "apres": 3.8,
-    "delta": -9.0
+    "apres": 5.4,
+    "delta": -7.4
    },
    {
     "label": "Fidélisation / rétention",
     "avant": 48.7,
-    "apres": 34.0,
-    "delta": -14.7
+    "apres": 33.9,
+    "delta": -14.8
    }
   ]
  },
@@ -4370,12 +4520,12 @@
    "n": 3
   },
   {
-   "label": "Club Med",
+   "label": "ARMONIE",
    "n": 2
   },
   {
-   "label": "ARMONIE",
-   "n": 1
+   "label": "ADSEARCH",
+   "n": 2
   },
   {
    "label": "INVOX",
@@ -4387,6 +4537,14 @@
   },
   {
    "label": "THENON RENOVATION",
+   "n": 1
+  },
+  {
+   "label": "MAAF",
+   "n": 1
+  },
+  {
+   "label": "Standard Ecom",
    "n": 1
   },
   {
@@ -4426,90 +4584,256 @@
    "n": 1
   },
   {
-   "label": "E consulting RH",
-   "n": 1
-  },
-  {
    "label": "Caisse d'Epargne Nord",
    "n": 1
   },
   {
    "label": "ISCOD",
    "n": 1
-  },
-  {
-   "label": "BAYARD SA",
-   "n": 1
   }
  ],
  "marche_cache": {
-  "n_recruteurs": 0,
-  "n_sans_offre": 0,
-  "liste": [],
-  "secteurs": []
+  "n_recruteurs": 20,
+  "n_sans_offre": 20,
+  "liste": [
+   {
+    "entreprise": "ADOBE SYSTEMS FRANCE SAS",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Edition de logiciels applicatifs",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/35038196800097/adobe-systems-france-sas"
+   },
+   {
+    "entreprise": "CENTRE FRANCE INFO REGION",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Activités des agences de presse",
+    "taille": "6-9",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/41125296800069/centre-france-info-region"
+   },
+   {
+    "entreprise": "SMARTRIPS",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Edition de logiciels applicatifs",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98783236700021/smartrips"
+   },
+   {
+    "entreprise": "ACCESS BRAIN",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Edition de logiciels applicatifs",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88442044900040/access-brain"
+   },
+   {
+    "entreprise": "NEXEN SOFTWARE",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Edition de logiciels applicatifs",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/99904858000024/nexen-software"
+   },
+   {
+    "entreprise": "COREN",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Autres travaux de finition",
+    "taille": "6-9",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/39761599800218/coren"
+   },
+   {
+    "entreprise": "AUVERGNE PRO SERVICES",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Autres travaux de finition",
+    "taille": "1-2",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/50167516900038/auvergne-pro-services"
+   },
+   {
+    "entreprise": "ACM",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Assurance vie",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44053655501069/acm"
+   },
+   {
+    "entreprise": "WALTIO",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Edition de logiciels applicatifs",
+    "taille": "10-19",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/84753565500025/waltio"
+   },
+   {
+    "entreprise": "LES EDITIONS DU COLPORTEUR",
+    "commune": "CLERMONT-FERRAND",
+    "secteur": "Édition de livres",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98992330500027/les-editions-du-colporteur"
+   },
+   {
+    "entreprise": "HARVEST FRANCE",
+    "commune": "AUBIERE",
+    "secteur": "Edition de logiciels applicatifs",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/35204234500145/harvest-france"
+   },
+   {
+    "entreprise": "FACE ET FACADES",
+    "commune": "COURNON-D'AUVERGNE",
+    "secteur": "Autres travaux de finition",
+    "taille": "1-2",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/42933129100014/face-et-facades"
+   },
+   {
+    "entreprise": "MARCHE AUX FLEURS",
+    "commune": "LEMPDES",
+    "secteur": "Commerce de gros (commerce interentreprises) de fleurs et plantes",
+    "taille": "3-5",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98254447000056/marche-aux-fleurs"
+   },
+   {
+    "entreprise": "HDM-SOFT",
+    "commune": "MUR-SUR-ALLIER",
+    "secteur": "Edition de logiciels applicatifs",
+    "taille": "1-2",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93207186300017/hdm-soft"
+   },
+   {
+    "entreprise": "HEIDI IMPORT EXPORT",
+    "commune": "Riom",
+    "secteur": "Commerce de gros (commerce interentreprises) de textiles",
+    "taille": "0-0",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/84491206300022/heidi-import-export"
+   },
+   {
+    "entreprise": "L'OUTIL PARFAIT",
+    "commune": "La Monnerie-le-Montel",
+    "secteur": "Fabrication d'autres outillages",
+    "taille": "100-199",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/74698012700045/marquardt"
+   },
+   {
+    "entreprise": "L'ATELIER DE SO",
+    "commune": "BELLERIVE-SUR-ALLIER",
+    "secteur": "Commerce de gros (commerce interentreprises) de fleurs et plantes",
+    "taille": "1-2",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91211225700015/l-atelier-de-so"
+   },
+   {
+    "entreprise": "AUDIO VISION SERVICE",
+    "commune": "BELLERIVE-SUR-ALLIER",
+    "secteur": "Commerce de gros (commerce interentreprises) d'appareils électroménagers",
+    "taille": "10-19",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/33809612600036/audio-vision-service"
+   },
+   {
+    "entreprise": "MEDAS INSTRUMENTS",
+    "commune": "VICHY",
+    "secteur": "Commerce de gros (commerce interentreprises) d'appareils électroménagers",
+    "taille": "10-19",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/31091454400021/medas-instruments"
+   },
+   {
+    "entreprise": "C.B.D.G.",
+    "commune": "CREUZIER-LE-NEUF",
+    "secteur": "Commerce de gros (commerce interentreprises) d'appareils électroménagers",
+    "taille": "6-9",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/97702021300038/c-b-d-g"
+   }
+  ],
+  "secteurs": [
+   {
+    "label": "Edition de logiciels applicatifs",
+    "n": 7
+   },
+   {
+    "label": "Autres travaux de finition",
+    "n": 3
+   },
+   {
+    "label": "Commerce de gros (commerce interentreprises) d'appareils électroménagers",
+    "n": 3
+   },
+   {
+    "label": "Commerce de gros (commerce interentreprises) de fleurs et plantes",
+    "n": 2
+   },
+   {
+    "label": "Activités des agences de presse",
+    "n": 1
+   },
+   {
+    "label": "Assurance vie",
+    "n": 1
+   },
+   {
+    "label": "Édition de livres",
+    "n": 1
+   },
+   {
+    "label": "Commerce de gros (commerce interentreprises) de textiles",
+    "n": 1
+   }
+  ]
  },
  "publication": {
-  "reference": "2026-12-17",
+  "reference": "2026-12-18",
   "semaines": [
    {
     "debut": "2026-10-26",
     "fin": "2026-11-01",
     "n_metier": 0,
-    "n_collectees": 6
+    "n_collectees": 5
    },
    {
     "debut": "2026-11-02",
     "fin": "2026-11-08",
     "n_metier": 3,
-    "n_collectees": 8
+    "n_collectees": 7
    },
    {
     "debut": "2026-11-09",
     "fin": "2026-11-15",
     "n_metier": 0,
-    "n_collectees": 7
+    "n_collectees": 6
    },
    {
     "debut": "2026-11-16",
     "fin": "2026-11-22",
     "n_metier": 5,
-    "n_collectees": 21
+    "n_collectees": 20
    },
    {
     "debut": "2026-11-23",
     "fin": "2026-11-29",
     "n_metier": 8,
-    "n_collectees": 38
+    "n_collectees": 35
    },
    {
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "n_metier": 14,
-    "n_collectees": 63
+    "n_metier": 12,
+    "n_collectees": 59
    },
    {
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "n_metier": 10,
-    "n_collectees": 70
+    "n_metier": 9,
+    "n_collectees": 66
    },
    {
     "debut": "2026-12-14",
-    "fin": "2026-12-17",
-    "n_metier": 11,
-    "n_collectees": 69
+    "fin": "2026-12-18",
+    "n_metier": 17,
+    "n_collectees": 80
    }
   ],
   "variantes": {
    "Chargé·e CRM": [
     0,
-    1,
+    0,
     0,
     3,
     4,
-    6,
-    9,
-    5
+    4,
+    8,
+    7
    ],
    "CRM manager / responsable CRM": [
     0,
@@ -4519,7 +4843,17 @@
     1,
     5,
     0,
-    3
+    6
+   ],
+   "Emailing / marketing client": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1
    ],
    "Marketing automation": [
     0,
@@ -4531,19 +4865,9 @@
     0,
     1
    ],
-   "Emailing / marketing client": [
-    0,
-    0,
-    0,
-    0,
-    2,
-    1,
-    0,
-    0
-   ],
    "Marketing relationnel / fidélisation": [
     0,
-    0,
+    1,
     0,
     1,
     1,
@@ -4557,14 +4881,64 @@
  },
  "veille": [
   {
-   "date_publication": "2026-12-17",
-   "intitule": "Campaign Manager CRM (F/H)",
+   "date_publication": "2026-12-18",
+   "intitule": "CRM Manager Luxe / Retail (F/H)",
    "entreprise": "",
    "commune": "75 - Paris",
    "contrat": "CDI",
    "alternance": "non",
    "canal": "France Travail",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9871877"
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9901931"
+  },
+  {
+   "date_publication": "2026-12-18",
+   "intitule": "Alternance Assistant chef de projet Marketing Client et CRM (H/F)",
+   "entreprise": "",
+   "commune": "75 - Paris",
+   "contrat": "CDD - 12 Mois",
+   "alternance": "oui",
+   "canal": "France Travail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9901534"
+  },
+  {
+   "date_publication": "2026-12-18",
+   "intitule": "Chef de projet CRM et digitalisation (H/F)",
+   "entreprise": "ADSEARCH",
+   "commune": "34 - Béziers",
+   "contrat": "CDI",
+   "alternance": "non",
+   "canal": "France Travail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9899481"
+  },
+  {
+   "date_publication": "2026-12-18",
+   "intitule": "SIEGE -  Digital & CRM Manager (H/F/X)",
+   "entreprise": "",
+   "commune": "Luxembourg",
+   "contrat": "CDI",
+   "alternance": "non",
+   "canal": "France Travail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9895244"
+  },
+  {
+   "date_publication": "2026-12-18",
+   "intitule": "Responsable Marketing CRM (H/F)",
+   "entreprise": "MAAF",
+   "commune": "79 - Niort",
+   "contrat": "CDI",
+   "alternance": "non",
+   "canal": "France Travail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9882009"
+  },
+  {
+   "date_publication": "2026-12-18",
+   "intitule": "CRM Manager / CDI / Full Remote (H/F)",
+   "entreprise": "Standard Ecom",
+   "commune": "75 - Paris",
+   "contrat": "CDI",
+   "alternance": "non",
+   "canal": "France Travail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9879935"
   },
   {
    "date_publication": "2026-12-17",
@@ -4575,6 +4949,16 @@
    "alternance": "non",
    "canal": "France Travail",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9868287"
+  },
+  {
+   "date_publication": "2026-12-16",
+   "intitule": "Chargé de base de données clients / CRM (H/F)",
+   "entreprise": "ARMONIE",
+   "commune": "92 - MALAKOFF",
+   "contrat": "CDD - 2 Mois",
+   "alternance": "non",
+   "canal": "France Travail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SMBB"
   },
   {
    "date_publication": "2026-12-16",
@@ -4608,7 +4992,7 @@
   },
   {
    "date_publication": "2026-12-15",
-   "intitule": "Chargé de base de données clients / CRM (H/F)",
+   "intitule": "Chargé de base de données clients / CRM H/F (H/F)",
    "entreprise": "ARMONIE",
    "commune": "92 - Malakoff",
    "contrat": "CDD - 2 Mois",
@@ -4748,16 +5132,6 @@
   },
   {
    "date_publication": "2026-12-09",
-   "intitule": "Stage Chargé(e) de campagnes CRM - Stage 6 mois H/F",
-   "entreprise": "",
-   "commune": "78 - Montigny-le-Bretonneux",
-   "contrat": "CDD - 12 Mois",
-   "alternance": "oui",
-   "canal": "France Travail",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9629913"
-  },
-  {
-   "date_publication": "2026-12-09",
    "intitule": "Chargé(e) CRM (H/F)",
    "entreprise": "Défi RH",
    "commune": "49 - Cholet",
@@ -4785,16 +5159,6 @@
    "alternance": "non",
    "canal": "France Travail",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9542575"
-  },
-  {
-   "date_publication": "2026-12-06",
-   "intitule": "Consultant en Marketing Digital et CRM (H/F)",
-   "entreprise": "E consulting RH",
-   "commune": "77 - Champs-sur-Marne",
-   "contrat": "CDI",
-   "alternance": "non",
-   "canal": "France Travail",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9541849"
   },
   {
    "date_publication": "2026-12-05",
@@ -4865,16 +5229,6 @@
    "alternance": "non",
    "canal": "France Travail",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9419654"
-  },
-  {
-   "date_publication": "2026-12-02",
-   "intitule": "Assistant(e) Chef de projets CRM (H/F)",
-   "entreprise": "Club Med",
-   "commune": "75 - Paris",
-   "contrat": "Intérim - 36 Mois",
-   "alternance": "non",
-   "canal": "France Travail",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9417521"
   },
   {
    "date_publication": "2026-12-02",
@@ -5037,16 +5391,6 @@
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8950787"
   },
   {
-   "date_publication": "2026-11-08",
-   "intitule": "Directeur de la Relation Client et CRM (H/F)",
-   "entreprise": "Club Med",
-   "commune": "Île-de-France",
-   "contrat": "CDI",
-   "alternance": "non",
-   "canal": "France Travail",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/8650857"
-  },
-  {
    "date_publication": "2026-11-07",
    "intitule": "Responsable CRM & SI H/F",
    "entreprise": "ADSEARCH",
@@ -5065,6 +5409,16 @@
    "alternance": "non",
    "canal": "France Travail",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8553135"
+  },
+  {
+   "date_publication": "2026-11-04",
+   "intitule": "Chargé(e) Marketing Relationnel (H/F)",
+   "entreprise": "TECHNO BAM",
+   "commune": "13 - SENAS",
+   "contrat": "CDI",
+   "alternance": "non",
+   "canal": "France Travail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216BPZD"
   },
   {
    "date_publication": "2026-10-15",
